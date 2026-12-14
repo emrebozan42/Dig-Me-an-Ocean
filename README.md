@@ -2,7 +2,15 @@
 
 Bir oyuncak kürek, kumun ortasında kalmış bir gemi ve denize kadar açılacak 76–178 metrelik bir kanal. Tek başına veya en fazla yedi arkadaşınla kaz, yükü sat, ekipmanını büyüt ve tersanedeki gemiyi yüzdür.
 
-**[Windows x64 sürümünü indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v8.8.0/Dig-Me-an-Ocean-8.8-Windows.zip)** · [Sürüm ve kullanım kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/latest)
+**[Windows x64 için Dig Me an Ocean 8.8.2'yi indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v8.8.2/Dig-Me-an-Ocean-8.8.2-Windows.zip)** · [Türkçe kullanım kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v8.8.2/Beni-Oku.txt) · [Sürüm notları](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/latest)
+
+## V8.8.2 · Zümrüt Adası'nda dallara dikkat
+
+- Ağaçlardaki maymunların sesini duyunca sarı halkadan çık. Muz kabuğu 16 saniye yerde kalır. Kayarsan yaklaşık 1,5 saniyede kalkarsın. Arkadaşın **E** ile seni hemen kaldırabilir.
+- Buzul Adası'nda karın üstünde **C** ile kartopu yap. Zümrüt Adası'nda yerdeki kozalağa yaklaş ve **C** ile al. **C** veya **sol tık** ile fırlat, **G** ile vazgeç. İkisi de can götürmez.
+- Zümrüt Adası'nda orman aletleriyle **Q** veya **sol tık** kullanarak yengece vururken oyunun durmasına yol açan hata düzeltildi.
+
+V8.8 ve V8.8.1 kayıtlarınla devam edebilirsin. Windows uygulamasından aynı odaya katılan herkes **8.8.2** kullanmalı.
 
 ## V8.8 · Dört zorluk seviyesi
 
@@ -43,7 +51,7 @@ Aynı iskeledeki mor tenteli dükkânda ürüne bakıp **E** ile satın al. Atö
 
 - **U** ile vakumu eline al ve sol tıkla 600 litrelik hazneyi yerleştir. Sol tıkla kum çekerken bir arkadaşın **E** ile yükü kovaya, arabaya veya banda aktarabilir.
 - **P** ile bandı eline al. Önizlemeyi takip ederek 1,5–7 metre aralıklarla sol tıkla istasyon kur. Sağ tıkla kurulumu bitir. Son istasyon satış tezgâhının önündeyse yük otomatik satılır.
-- **O** ile metal dedektörünü eline al. Yere kurduğun dedektörün sinyalini yakından dinleyebilir, **E** ile geri alabilirsin. Sonarı alınca haritada batık ve iki mağara girişi işaretlenir. Pirinç anahtarı çıkarıp sandığı aç. Kraliçe yengeç kıskaçlarını kaldırınca kırmızı çemberin dışına çık.
+- **O** ile metal dedektörünü eline al. Sinyali takip et ve **sol tık** ile buluntuyu tayfana işaretle. Kazmak için küreğine geç. Sonarı alınca haritada batık ve iki mağara girişi işaretlenir. Pirinç anahtarı çıkarıp sandığı aç. Kraliçe yengeç kıskaçlarını kaldırınca kırmızı çemberin dışına çık.
 - **Z** ile bir arkadaşını veya devrilen arabayı halatla çek. Dik kenarlarda kum çökebilir. Gelgit, denize bağlı sığ çukurları doldurup boşaltır.
 - **I** ile projektörü eline al. Sol tıkla kur, **E** ile geri al. Gece parlayan kristalleri topla.
 
@@ -69,9 +77,9 @@ Ana menüden **Karakterim** ekranını aç. Başlığını, başlık rengini, y�
 
 ## Birlikte oyna
 
-1. Oda sahibi V8.8 ZIP dosyasının tamamını çıkarsın ve **Dig Me an Ocean.exe** dosyasını açsın. Microsoft Edge WebView2 Runtime gerekir.
+1. Oda sahibi V8.8.2 ZIP dosyasının tamamını çıkarsın ve **Dig Me an Ocean.exe** dosyasını açsın. Microsoft Edge WebView2 Runtime gerekir.
 2. **Arkadaşlarla oyna → Oda kur → Kopyala** yoluyla daveti al. Bağlantıyı yalnızca güvendiğin arkadaşlarına gönder.
-3. Arkadaşların bağlantıyı Chrome veya Edge'de açıp **Odaya katıl** düğmesine basabilir. Windows uygulamasından katılanlar da V8.8 kullanmalı.
+3. Arkadaşların bağlantıyı Chrome veya Edge'de açıp **Odaya katıl** düğmesine basabilir. Windows uygulamasından katılanlar da V8.8.2 kullanmalı.
 4. Herkes lobide farklı bir ad yazıp **Hazırım** desin. Kaptan da hazır olduğunda **Oyunu başlat** düğmesine bassın. Yeni kazı varsayılandır. Önceki kayıt için **Son kazıya devam et** seçeneğini işaretle.
 5. Mikrofon kapalı başlar. **N** ile aç ve izin ver. **L** tuşuna basılı tutarak konuş. **Esc** menüsünden açık mikrofonu seçebilir, oyuncuları ayrı ayrı susturabilir ve daveti tekrar kopyalayabilirsin.
 
