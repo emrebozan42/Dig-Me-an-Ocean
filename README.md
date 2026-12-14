@@ -2,7 +2,28 @@
 
 Bir oyuncak kürek, kumun ortasında kalmış bir gemi ve denize kadar açılacak 76–160 metrelik bir kanal. Tek başına veya en fazla yedi arkadaşınla kaz, yükü sat, ekipmanını büyüt ve tersanedeki gemiyi yüzdür.
 
-**[Windows x64 sürümünü indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v8.1.0/Dig-Me-an-Ocean-8.1-Windows.zip)** · [Sürüm ve kullanım kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/latest)
+**[Windows x64 sürümünü indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v8.2.0/Dig-Me-an-Ocean-8.2-Windows.zip)** · [Sürüm ve kullanım kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/latest)
+
+## V8.2 · Kum kalıpları
+
+**M** ile haritadaki Keşif işaretini bul. Karşı kıyıdaki turuncu tenteli tezgâhta sekiz modeli ayrı ayrı satın alabilirsin. Kale, yengeç, ördek, denizyıldızı, kaplumbağa, deniz feneri, köpekbalığı ve ahtapot arasından seçim yap. Aldığın her modeli tüm tayfa kullanabilir. Seçili kalıp beş taşıma alanının yanında, kendi kutusunda görünür.
+
+1. **K** ile seçili kalıbı eline al. Model değiştirmek için **K** tuşunu basılı tut, fare tekerleğini çevir ve **K** tuşunu bırak.
+2. **Sol tıkla** kalıbı yere koy. Kürekle kum kaz, kalıba bakıp **sol tıkla** veya **E** ile doldur. Bir arkadaşın da doldurabilir. Her kalıp 2 litre alır. Fazla kum kürekte kalır.
+3. Dolu kalıbı **E** ile al. Turkuaz önizleme istediğin yere geldiğinde **sol tıkla** kalıbı ters çevir ve heykelini dik. Kırmızı önizleme o yere kuramayacağını gösterir.
+4. Heykele bakıp **Q** veya **sol tık** ile vur. Yumruk atmak için önce boş kutuyu seç. Dağılan kumu tekrar toplayabilirsin.
+
+V8.1'de kum kalıbını satın aldıysan eski kaydında kale, taçlı yengeç ve ördek açık gelir.
+
+## Keşif Atölyesi
+
+Aynı iskeledeki mor tenteli dükkânda ürüne bakıp **E** ile satın al. Atölye ekipmanlarını tüm tayfa kullanabilir. Fare tekerleğiyle kullanacağın aracı eline al. **Sol tıkla** yerleştir, **sağ tık** veya **G** ile elindeki aracı kaldır.
+
+- **U** ile vakumu eline al ve sol tıkla 600 litrelik hazneyi yerleştir. Sol tıkla kum çekerken bir arkadaşın **E** ile yükü kovaya, arabaya veya banda aktarabilir.
+- **P** ile bandı eline al. Önizlemeyi takip ederek 1,5–7 metre aralıklarla sol tıkla istasyon kur. Sağ tıkla kurulumu bitir. Son istasyon satış tezgâhının önündeyse yük otomatik satılır.
+- **O** ile metal dedektörünü eline al. Yere kurduğun dedektörün sinyalini yakından dinleyebilir, **E** ile geri alabilirsin. Sonarı alınca haritada batık ve iki mağara girişi işaretlenir. Pirinç anahtarı çıkarıp sandığı aç. Kraliçe yengeç kıskaçlarını kaldırınca kırmızı çemberin dışına çık.
+- **Z** ile bir arkadaşını veya devrilen arabayı halatla çek. Dik kenarlarda kum çökebilir. Gelgit, denize bağlı sığ çukurları doldurup boşaltır.
+- **I** ile projektörü eline al. Sol tıkla kur, **E** ile geri al. Gece parlayan kristalleri topla.
 
 ## Mağara dalışları
 
@@ -11,17 +32,6 @@ Kıyıdaki şamandıralara yüz. **Mercan Geçidi** için 60 saniyelik tüp, **A
 - Kürek Atölyesi'nden kazma veya kaya kırıcı edin. Çatlak duvarı ve maden damarını kırmak için nişan alıp **sol tuşu** basılı tut. Arkadaşların da aynı kayayı kırabilir.
 - **M** ile mağara planına bak. Turkuaz ip ana yolu, sarı ip yan galerileri gösterir. Batık sonarı kapalı duvarların arkasını da gösterir.
 - Açılan numuneyi **E** ile al. Işıklı okları takip et ve tavanı geçince **Boşluk** ile yüzeye çık. Ödül ortak kasaya yatar. Bayılırsan numune mağarada tekrar alınabilir. Kırılan duvarlar açık kalır.
-
-## Keşif Atölyesi
-
-**M** haritasında Keşif işaretini bul. Karşı kıyıdaki mor tenteli dükkâna gir ve ürüne bakıp **E** ile satın al. Atölyeden aldığın yedi ekipman tüm tayfaya açılır. Taşıma kutularında yer kaplamaz.
-
-- **U** ile vakumun 600 litrelik haznesini kur. Sol tıkla kum çekerken bir arkadaşın **E** ile yükü kovaya, arabaya veya banda aktarabilir.
-- **P** ile 1,5–7 metre aralıklarla bir taşıma bandı kur. Son istasyonu satış tezgâhının önüne yerleştirirsen yük otomatik satılır.
-- **O** ile metal dedektörünü aç. Sonarı alınca haritada batık ve iki mağara girişi işaretlenir. Pirinç anahtarı çıkarıp sandığı aç. Kraliçe yengeç kıskaçlarını kaldırınca kırmızı çemberin dışına çık.
-- **Z** ile bir arkadaşını veya devrilen arabayı halatla çek. Dik kenarlarda kum çökebilir. Gelgit, denize bağlı sığ çukurları doldurup boşaltır.
-- **I** ile projektör kur ve gece parlayan kristalleri topla.
-- **K** ile iki litre kumdan kale, taçlı yengeç veya ördek yap. Aynı noktada tekrar **K** ile kumu geri alabilirsin.
 
 ## Geceleri ve su altında çalış
 
@@ -37,9 +47,9 @@ Ana menüden **Karakterim** ekranını aç. Başlığını, başlık rengini, y�
 
 ## Birlikte oyna
 
-1. Oda sahibi V8.1 ZIP dosyasının tamamını çıkarsın ve **Dig Me an Ocean.exe** dosyasını açsın. Microsoft Edge WebView2 Runtime gerekir.
+1. Oda sahibi V8.2 ZIP dosyasının tamamını çıkarsın ve **Dig Me an Ocean.exe** dosyasını açsın. Microsoft Edge WebView2 Runtime gerekir.
 2. **Arkadaşlarla oyna → Oda kur → Kopyala** yoluyla daveti al. Bağlantıyı yalnızca güvendiğin arkadaşlarına gönder.
-3. Arkadaşların bağlantıyı Chrome veya Edge'de açıp **Odaya katıl** düğmesine basabilir. Windows uygulamasından katılanlar da V8.1 kullanmalı.
+3. Arkadaşların bağlantıyı Chrome veya Edge'de açıp **Odaya katıl** düğmesine basabilir. Windows uygulamasından katılanlar da V8.2 kullanmalı.
 4. Herkes lobide farklı bir ad yazıp **Hazırım** desin. Kaptan da hazır olduğunda **Oyunu başlat** düğmesine bassın. Yeni kazı varsayılandır. Önceki kayıt için **Son kazıya devam et** seçeneğini işaretle.
 5. Mikrofon kapalı başlar. **N** ile aç ve izin ver. **L** tuşuna basılı tutarak konuş. **Esc** menüsünden açık mikrofonu seçebilir, oyuncuları ayrı ayrı susturabilir ve daveti tekrar kopyalayabilirsin.
 
@@ -49,7 +59,7 @@ Oda sahibi oyunda kalmalı. İnternet odaları [Cloudflare Quick Tunnel](https:/
 
 İlk iki kişi için 76 m uzunluğunda, 6,2 m genişliğinde ve 1,4 m derinliğinde bir kanal yeterli. Gemi ve harita, kaptan oyunu başlattığında lobide bulunan kişi sayısına göre oluşur. Sekiz kişide kanal 160 m uzunluğunda, en az 9,4 m genişliğinde ve 1,7 m derinliğinde olmalı. **M** haritasında gerekli ölçüleri ve satış noktalarını görebilirsin.
 
-Bir arkadaşın ayrılırsa boşalan koltuğa bir başkası gelebilir. Başlangıçtaki ekip kapasitesi sefer boyunca sabittir. Eski kayıtla devam ederken harita gerekirse genişler. V8.1 kayıtları önceki sürümlerden ayrı tutulur.
+Bir arkadaşın ayrılırsa boşalan koltuğa bir başkası gelebilir. Başlangıçtaki ekip kapasitesi sefer boyunca sabittir. Eski kayıtla devam ederken harita gerekirse genişler. V8.2 kayıtları önceki sürümlerden ayrı tutulur.
 
 ## İlk kazı
 
