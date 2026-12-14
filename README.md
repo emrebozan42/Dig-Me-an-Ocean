@@ -1,10 +1,32 @@
 # Dig Me an Ocean
 
-Bir oyuncak kürek, kumun ortasında kalmış bir gemi ve denize kadar açılacak 76–160 metrelik bir kanal. Tek başına veya en fazla yedi arkadaşınla kaz, yükü sat, ekipmanını büyüt ve tersanedeki gemiyi yüzdür.
+Bir oyuncak kürek, kumun ortasında kalmış bir gemi ve denize kadar açılacak 76–178 metrelik bir kanal. Tek başına veya en fazla yedi arkadaşınla kaz, yükü sat, ekipmanını büyüt ve tersanedeki gemiyi yüzdür.
 
-**[Windows x64 sürümünü indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v8.2.0/Dig-Me-an-Ocean-8.2-Windows.zip)** · [Sürüm ve kullanım kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/latest)
+**[Windows x64 sürümünü indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v8.8.0/Dig-Me-an-Ocean-8.8-Windows.zip)** · [Sürüm ve kullanım kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/latest)
 
-## V8.2 · Kum kalıpları
+## V8.8 · Dört zorluk seviyesi
+
+**Çok kolay** ve **Kolay** ayrı seçenekler. İlk seferinde zorluğu giriş ekranından seç. Kayıtlı oyunun varsa **Devam et** ile aynı adaya dön veya **Yeni oyun** ile farklı bir zorluk seç. Kayıt kartında ada, zorluk ve altın bakiyesi görünür.
+
+Özel odada kaptan seviyeyi seçer. Gemi ve kanal, seviye ve tayfa büyüklüğüne göre birlikte ölçeklenir. Herkes ölçüleri lobide görür. Zorluk değişirse tüm tayfanın tekrar **Hazırım** demesi gerekir.
+
+| 8 kişilik sefer | Kanal boyu | En az genişlik | En az derinlik | Alınan hasar |
+| --- | ---: | ---: | ---: | ---: |
+| Çok kolay | 122 m | 6,6 m | 1,11 m | %50 |
+| Kolay | 142 m | 7,8 m | 1,39 m | %75 |
+| Standart | 160 m | 9,4 m | 1,70 m | %100 |
+| Zor | 178 m | 10,6 m | 1,90 m | %125 |
+
+Standart, önceki sürümlerin ölçülerini korur. Zorluk ayrıca buz kilitlerinin, kadim kapokların ve orman mağarası mührünün dayanıklılığını değiştirir.
+
+## Tersaneden Buzul ve Zümrüt adalarına
+
+- Geçidi açtıktan sonra tüm tayfa merdivenle güverteye çıksın. **M** kanal haritasını, **B** Buluntular defterini açar.
+- **Buzul Adası**'nda igloda ısın, kıyafetlerini geliştir, buzu kır ve balık tut. Kazmayla kırdığın buzlar sırt sepetine gider. Testere tek parça blok çıkarır. **E** ile kucakla, **G** ile bırak, **C** ile arkadaşının ayaklarına kaydır. Taşırken bloğun bir kez elinden kayma olasılığı %10.
+- **Zümrüt Adası**'nda baltayla veya testereyle kadim kapokları kes, topladığın odunları sırtında taşı ve mağaranın sırrını çöz.
+- **Tab** ile kamera değiştir. Üçüncü şahısta **Alt** tuşunu basılı tutup fareyle etrafına bak.
+
+## Kum kalıpları
 
 **M** ile haritadaki Keşif işaretini bul. Karşı kıyıdaki turuncu tenteli tezgâhta sekiz modeli ayrı ayrı satın alabilirsin. Kale, yengeç, ördek, denizyıldızı, kaplumbağa, deniz feneri, köpekbalığı ve ahtapot arasından seçim yap. Aldığın her modeli tüm tayfa kullanabilir. Seçili kalıp beş taşıma alanının yanında, kendi kutusunda görünür.
 
@@ -47,9 +69,9 @@ Ana menüden **Karakterim** ekranını aç. Başlığını, başlık rengini, y�
 
 ## Birlikte oyna
 
-1. Oda sahibi V8.2 ZIP dosyasının tamamını çıkarsın ve **Dig Me an Ocean.exe** dosyasını açsın. Microsoft Edge WebView2 Runtime gerekir.
+1. Oda sahibi V8.8 ZIP dosyasının tamamını çıkarsın ve **Dig Me an Ocean.exe** dosyasını açsın. Microsoft Edge WebView2 Runtime gerekir.
 2. **Arkadaşlarla oyna → Oda kur → Kopyala** yoluyla daveti al. Bağlantıyı yalnızca güvendiğin arkadaşlarına gönder.
-3. Arkadaşların bağlantıyı Chrome veya Edge'de açıp **Odaya katıl** düğmesine basabilir. Windows uygulamasından katılanlar da V8.2 kullanmalı.
+3. Arkadaşların bağlantıyı Chrome veya Edge'de açıp **Odaya katıl** düğmesine basabilir. Windows uygulamasından katılanlar da V8.8 kullanmalı.
 4. Herkes lobide farklı bir ad yazıp **Hazırım** desin. Kaptan da hazır olduğunda **Oyunu başlat** düğmesine bassın. Yeni kazı varsayılandır. Önceki kayıt için **Son kazıya devam et** seçeneğini işaretle.
 5. Mikrofon kapalı başlar. **N** ile aç ve izin ver. **L** tuşuna basılı tutarak konuş. **Esc** menüsünden açık mikrofonu seçebilir, oyuncuları ayrı ayrı susturabilir ve daveti tekrar kopyalayabilirsin.
 
@@ -57,9 +79,9 @@ Oda sahibi oyunda kalmalı. İnternet odaları [Cloudflare Quick Tunnel](https:/
 
 ## Kanal ve gemi
 
-İlk iki kişi için 76 m uzunluğunda, 6,2 m genişliğinde ve 1,4 m derinliğinde bir kanal yeterli. Gemi ve harita, kaptan oyunu başlattığında lobide bulunan kişi sayısına göre oluşur. Sekiz kişide kanal 160 m uzunluğunda, en az 9,4 m genişliğinde ve 1,7 m derinliğinde olmalı. **M** haritasında gerekli ölçüleri ve satış noktalarını görebilirsin.
+Standart zorlukta ilk iki kişi için 76 m uzunluğunda, 6,2 m genişliğinde ve 1,4 m derinliğinde bir kanal yeterli. Kaptan oyunu başlattığında gemi ve harita lobide bulunan kişi sayısına ve zorluğa göre oluşur. Sekiz kişide kanal 160 m uzunluğunda, en az 9,4 m genişliğinde ve 1,7 m derinliğinde olmalı. **M** haritasında gerekli ölçüleri ve satış noktalarını görebilirsin.
 
-Bir arkadaşın ayrılırsa boşalan koltuğa bir başkası gelebilir. Başlangıçtaki ekip kapasitesi sefer boyunca sabittir. Eski kayıtla devam ederken harita gerekirse genişler. V8.2 kayıtları önceki sürümlerden ayrı tutulur.
+Bir arkadaşın ayrılırsa boşalan koltuğa bir başkası gelebilir. Başlangıçtaki ekip kapasitesi sefer boyunca sabittir. Eski kayıtla devam ederken harita gerekirse genişler. V8.8, eski kayıtları Standart seviyede açar ve ilerlemeyi ayrı bir kayıt alanında saklar.
 
 ## İlk kazı
 
