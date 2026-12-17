@@ -2,29 +2,39 @@
 
 Bir oyuncak kürek, kumun ortasında kalmış bir gemi ve denize kadar açılacak 76–178 metrelik bir kanal. Tek başına veya en fazla yedi arkadaşınla kaz, yükü sat, ekipmanını büyüt ve tersanedeki gemiyi yüzdür.
 
-**[Dig Me an Ocean 8.9.0’ı indir · Windows x64](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v8.9.0/Dig-Me-an-Ocean-8.9.0-Windows.zip)** · [Türkçe kılavuz](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v8.9.0/Beni-Oku.txt) · [Sürüm notları](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/latest)
+**[Dig Me an Ocean 9.0.0 · Windows x64 indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.0/Dig-Me-an-Ocean-9.0.0-Windows.zip)** · [Türkçe kılavuz](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.0/Beni-Oku.txt) · [SHA-256](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.0/SHA256SUMS.txt)
 
-ZIP’in tamamını bir klasöre çıkarıp **Dig Me an Ocean.exe** dosyasını aç. Microsoft Edge WebView2 Runtime gerekir. Tek başına çevrimdışı oynamak için **game.html** dosyasını da açabilirsin. Oyun ve sunucu dijital imza taşımaz.
+ZIP’in tamamını yeni bir klasöre çıkar ve **Dig Me an Ocean.exe** dosyasını aç. Microsoft Edge WebView2 Runtime gerekir. Tek başına çevrimdışı oynamak için **game.html** dosyasını da açabilirsin. Oyun ve sunucu dijital imza taşımaz.
 
-## 8.9.0 · Tayfa ve Makineler
+## Arkadaşlarınla oyna · 2–8 kişi
 
-- **F2** ile üç adada da garajı aç. Ekskavatör tek seferde 6.000 litreye, kule vinci 12.000 litreye kadar malzeme alır. **Sol tıkla** kazılacak yeri seç, kepçe kalkınca **sağ tıkla** yükü satış haznesine gönder. Ekskavatör turuncu, vinç mavi hazneye boşaltır.
-- **F2** ile koşu, güç ve yüzmeyi tüm tayfa için geliştir. Her becerinin beş kademesi var. Gücü son kademeye çıkardığında dolu kova seni yavaşlatmaz.
+1. Herkes **9.0.0 Windows sürümünü** açsın. Kaptan **Arkadaşlarla oyna** menüsünden kapasiteyi seçsin. İki kişilik odada üçüncü oyuncu giremez. Sekiz kişilik oda açarsanız iki kişiyle başlasanız bile gemi ve harita sekiz kişilik olur.
+2. Yalnız arkadaşlarınla oynamak için **Sadece davet** seç ve istersen odaya şifre koy. Kayıtlı sefer için **Son kazıya devam et** seçeneğini işaretle. Ardından **Oda kur → Kopyala** ile daveti al.
+3. Arkadaşların oyunu en az bir kez açtıktan sonra `digmeanocean://` ile başlayan daveti oyundaki **Davetle katıl** alanına yapıştırsın. Şifreyi ayrı paylaş. Herkese açık odaları **Çevrimiçi odalar** bölümünden bulabilirsin.
+4. Herkes adını seçip **Hazırım** desin. Kaptan **Oyunu başlat** düğmesine bassın. Mikrofonu **N** ile aç, **L** tuşuna basılı tutarak konuş.
+
+Varsayılan doğrudan bağlantıda (WebRTC) kaptan ve katılımcı birbirinin IP adresini görebilir. Herkese açık odaların daveti ve doluluk bilgileri herkese açık Nostr sunucularına iletilir. Şifre ve oyuncu adları duyuruda yer almaz. Bağlantı kurulamazsa kaptan yeni bir odada Cloudflare tünelini deneyebilir. Kaptan oyundan çıkınca davet sona erer.
+
+## 9.0.0 · İlk Su
+
+- **Oyuncak kürekle başla.** Denizden şamandıraya kadar kaz. İlk teslimatta tayfaya prim gelir. Şamandıra kalktığında **E** ile yüzen ikmali al. İki çizgili direk geminin geçeceği genişliği, ekranın üstündeki sayaç kaç santimetre daha kazman gerektiğini gösterir.
+- **Hazineyi kulak vererek bul.** Üç adada da hazine işaretleri kaldırıldı. **O** ile metal dedektörünü eline al. Sinyal hızlanıp beş çubuk dolunca yavaşla. Çift sesten sonra kaz. Sandığı **E** ile aç, bir kez daha **E** ile ödülü al. Tersanede her seferde yedi büyük buluntudan biri gizli.
+- **Suyun yönünü değiştir.** Dik kum duvarları kayabilir, ince bir seti açınca su seni sürükleyebilir. Tersane ve Zümrüt’te sığ kıyıya bakıp 16 L kumla **Shift + T** ile set kur veya sök.
+- **Tayfana göz kulak ol.** Kepçeye bin, vinç askısına tutun veya banda atla. Kuma gömülen arkadaşını **E** ile çıkar. Gömüldüysen **E** tuşuna üç kez basarak kurtulabilirsin.
+- **Gemiyi birlikte yüzdür.** Tüm tayfa merdivenle güverteye çıksın. Tersanede **F** ile düdüğü çalınca önceki kıyı çizgisi kısa süre görünür. Sefer sonundaki tayfa fotoğrafını **F7** ile açıp **Enter** ile kaydet.
+
+Kariyerini koruyarak başlangıcı denemek için **Yeni oyun → İlk su · Ayrı kayıt** seç. **Yeni oyun başlat** mevcut tek oyunculu kaydın üzerine yazar. Eski seferini sürdürmek için aynı Windows profilinde **Devam et** seçeneğini kullan. Yeni metinlerin bazıları yalnızca Türkçe veya İngilizce görünebilir.
+
+## Garaj ve tayfa eğitimi
+
+- **M** ile Garaj’ı bul. **Tayfa & Makineler** tabelasının altındaki ürünlerin fiyat etiketine bakıp **E** ile satın al. Koşu, güç ve yüzme eğitimlerinin her biri beş kademeli ve tüm tayfayı etkiler.
+- **Paletli ekskavatör** ile 6.000 litreye kadar yük al. **WASD** ile sür, **Q / E** ile kolu ayarla. Turuncu ızgaralı satış sahasına git.
+- **Kule vinç** kıyıda sabittir. **A / D** ile kolu döndür, **W / S** ile kıskacı hareket ettir. En fazla 12.000 litrelik yükü yandaki yük gemisinin mavi çerçeveli ambarına bırak.
+- İki makinede de **sol tıkla** kaz. Satışa hizalanmak için **R**’yi basılı tut. Hedef yeşil olunca **sağ tıkla** boşalt. **Tab** kamerayı değiştirir, **G** ile araçtan inersin.
 - Altın kasası ortak, satın aldığın ekipman kişisel. Birden çok el arabası alabilir, boş aletini, kovanı veya arabanı alım tezgâhında **Delete** ile yarı fiyatına satabilirsin.
 - İki kişi oynuyorsanız adaya iki vakum ve iki bant kurabilirsiniz. Her türün sınırını aktif oyuncu sayısı belirler. Aynı türden her yeni makinenin fiyatı %50 artar.
 - Vakumla çekilen, kürekten dökülen ve banda aktarılan malzemenin hareketini görebilirsin. El arabası sürüşü ve diğer oyuncuların hareketlerinin eşitlenmesi iyileştirildi.
 - **Ayarlar → Tuşlar** bölümünden kontrolleri değiştir. Ada haritasının varsayılan tuşu **F3** oldu.
-
-Aynı profildeki 8.8 serisi kayıtlarını sürdürebilirsin. Yeni ilerleme 8.9 için ayrı kaydedilir. Bazı yeni menüler Türkçe görünür.
-
-## Arkadaşlarınla oyna · 2–8 kişi
-
-1. Herkes Windows sürümü **8.9.0**’ı açsın. Kaptan **Arkadaşlarla oyna** menüsünden kapasiteyi seçsin. İki kişilik odada üçüncü oyuncu giremez. Sekiz kişilik oda açarsanız iki kişiyle başlasanız bile gemi ve harita sekiz kişilik olur.
-2. Yalnız arkadaşlarınla oynamak için **Sadece davet** seç ve istersen odaya şifre koy. Kayıtlı sefer için **Son kazıya devam et** seçeneğini işaretle. Ardından **Oda kur → Kopyala** ile daveti al.
-3. Arkadaşların `digmeanocean://` ile başlayan daveti oyundaki **Davetle katıl** alanına yapıştırsın. Şifreyi ayrı paylaş. Herkese açık odaları **Çevrimiçi odalar** bölümünden bulabilirsin.
-4. Herkes adını seçip **Hazırım** desin. Kaptan **Oyunu başlat** düğmesine bassın. Mikrofonu **N** ile aç, **L** tuşuna basılı tutarak konuş.
-
-Varsayılan doğrudan bağlantıda (WebRTC) kaptan ve katılımcı birbirinin IP adresini görebilir. Herkese açık odaların daveti ve doluluk bilgileri herkese açık Nostr sunucularına iletilir. Şifre ve oyuncu adları duyuruda yer almaz. Bağlantı kurulamazsa kaptan yeni bir odada Cloudflare tünelini deneyebilir. Kaptan oyundan çıkınca davet sona erer.
 
 ## V8.8.2 · Zümrüt Adası'nda dallara dikkat
 
@@ -67,11 +77,11 @@ V8.1'de kum kalıbını satın aldıysan eski kaydında kale, taçlı yengeç ve
 
 ## Keşif Atölyesi
 
-Aynı iskeledeki mor tenteli dükkânda ürüne bakıp **E** ile satın al. Her oyuncu kendi ekipmanını satın alır. Fare tekerleğiyle kullanacağın aracı eline al. **Sol tıkla** yerleştir, **sağ tık** veya **G** ile elindeki aracı kaldır.
+Aynı iskeledeki mor tenteli dükkânda ürüne bakıp **E** ile satın al. Her oyuncu kendi ekipmanını satın alır. Fare tekerleğiyle kullanacağın aracı eline al. Dedektör yürürken otomatik tarar.
 
 - **U** ile vakumu eline al ve sol tıkla 600 litrelik hazneyi yerleştir. Sol tıkla kum çek. Hazneye yaklaşıp **E** ile yükü kovaya, arabaya veya banda aktar.
 - **P** ile bandı eline al. Önizlemeyi takip ederek 1,5–7 metre aralıklarla sol tıkla istasyon kur. Sağ tıkla kurulumu bitir. Son istasyon satış tezgâhının önündeyse yük otomatik satılır.
-- **O** ile metal dedektörünü eline al. Sinyali takip et ve **sol tık** ile buluntuyu tayfana işaretle. Kazmak için küreğine geç. Sonarı alınca haritada batık ve iki mağara girişi işaretlenir. Pirinç anahtarı çıkarıp sandığı aç. Kraliçe yengeç kıskaçlarını kaldırınca kırmızı çemberin dışına çık.
+- **O** ile dedektörü eline al. Hazine radarı tarama menzilini 24 metreden 32 metreye çıkarır. Batık sonarı haritada mağara girişlerini gösterir. Batığın ve pirinç anahtarın yerini dedektörle bul.
 - **Z** ile bir arkadaşını veya devrilen arabayı halatla çek. Dik kenarlarda kum çökebilir. Gelgit, denize bağlı sığ çukurları doldurup boşaltır.
 - **I** ile projektörü eline al. Sol tıkla kur, **E** ile geri al. Gece parlayan kristalleri topla.
 
