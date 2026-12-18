@@ -7,14 +7,30 @@ const executablePath=resolve('build/Dig Me an Ocean.app/Contents/MacOS/Dig Me an
 const apps=[];
 const rooms=[];
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
-async function open(label){
+let backend;
+async function open(label,mode=backend||'default'){
+  const flags=mode==='default'?[]:mode==='gl'?['--use-gl=angle','--use-angle=gl','--ignore-gpu-blocklist']:['--use-gl=angle','--use-angle=swiftshader','--disable-gpu-compositing','--enable-unsafe-swiftshader'];
+  console.log('Starting',label,mode);
   const e=await _electron.launch({executablePath,timeout:35000,
-    args:['--user-data-dir='+resolve('test-'+label),'--use-angle=swiftshader','--enable-unsafe-swiftshader','--mute-audio']});
+    args:['--user-data-dir='+resolve('test-'+label+'-'+mode),'--mute-audio',...flags]});
   apps.push(e);
   const page=await e.firstWindow({timeout:26000});
   page.setDefaultTimeout(24000);
   page.on('pageerror',err=>console.log('Renderer failure',err.name,String(err.message).slice(0,85).replace(/[a-f0-9]{12,}/gi,'***')));
-  await page.waitForSelector('.edition');
+  try{await page.waitForSelector('.edition',{timeout:14000})}
+  catch(err){
+    console.log('GPU status',await e.evaluate(({app})=>app.getGPUFeatureStatus()));
+    console.log('WebGL2 status',await page.evaluate(()=>{
+      const c=document.createElement('canvas');let status='';
+      c.addEventListener('webglcontextcreationerror',e=>status=e.statusMessage);
+      return [!!c.getContext('webgl2'),status]
+    }));
+    if(mode==='swift')throw err;
+    apps.pop();
+    await e.close();
+    return open(label,mode==='default'?'gl':'swift');
+  }
+  backend=mode;
   assert.match(await page.locator('.edition').textContent(),/9\.0\.2/);
   const checks=await page.evaluate(()=>[!!window.oceanMac,typeof require,window.isSecureContext,!!crypto.subtle]);
   assert.deepEqual(checks,[true,'undefined',true,true]);
