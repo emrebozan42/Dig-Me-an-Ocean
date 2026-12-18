@@ -15,7 +15,7 @@ Bir oyuncak kürek, kumun ortasında kalmış bir gemi ve denize kadar açılaca
 
 **Mac ve Windows aynı odada oynayabilir.** Her iki uygulamada da internet odası kurabilir, davetle katılabilir veya çevrimiçi odaları görebilirsin. Tarayıcı paketinde tek oyunculu oynayabilir ya da bir davete katılabilirsin.
 
-**Bağlantı testi** · Apple Silicon uygulamasıyla açılan şifreli odaya Windows 9.0.2 üzerinden katılıp sefere başladık. Intel paketinin yerleşik sunucusu iki oyuncuyla lobi ve başlatma testini geçti. Sanal Intel Mac’te WebGL 2 kullanılamadığı için görüntüyü Intel donanımında doğrulayamadık.
+**Bağlantı testi** · Apple Silicon uygulamasıyla açılan şifreli odaya Windows 9.0.2 üzerinden katılıp sefere başladık. Intel paketinin oda sunucusu iki oyuncuyla başlatma testini geçti. Intel uygulamasını Rosetta ile çalıştırdığımızda Windows oyuncusu lobiye katıldı, ancak seferin iki bilgisayarda da açıldığını doğrulayamadık. Sanal Intel Mac’te WebGL 2 kullanılamadı. M serisi Mac’lerde Apple Silicon paketini seç.
 
 Mac modelini **Apple menüsü → Bu Mac Hakkında** bölümünden kontrol et. Uygulama oda sunucusunu içerir. Mac’te bağımsız bir kayıt profili açılır. Apple Developer ID imzası ve Apple noter onayı bulunmuyor. macOS ilk açılışı engelleyebilir. [Apple’ın uygulama güvenliği kılavuzu](https://support.apple.com/tr-tr/102445) bu uyarıları açıklıyor. Windows uygulaması için WebView2 Runtime gerekir. Windows programları dijital imza taşımaz.
 
