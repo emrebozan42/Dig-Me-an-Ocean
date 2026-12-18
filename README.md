@@ -2,20 +2,31 @@
 
 Bir oyuncak kürek, kumun ortasında kalmış bir gemi ve denize kadar açılacak 76–178 metrelik bir kanal. Tek başına veya en fazla yedi arkadaşınla kaz, yükü sat, ekipmanını büyüt ve tersanedeki gemiyi yüzdür.
 
-**[Windows x64 · 9.0.2 indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Dig-Me-an-Ocean-9.0.2-Windows.zip)** · [Tarayıcı sürümü](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Dig-Me-an-Ocean-9.0.2-Browser.zip) · [Türkçe kılavuz](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Beni-Oku.txt) · [SHA-256](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/SHA256SUMS.txt)
+## 9.0.2 indir
 
-**Windows** için ZIP’in tamamını yeni bir klasöre çıkar ve **Dig Me an Ocean.exe** dosyasını aç. Microsoft Edge WebView2 Runtime gerekir. Oyun ve sunucu dijital imza taşımaz.
+| Bilgisayar | İndir | Nasıl açılır? |
+| --- | --- | --- |
+| Mac · Apple Silicon (M serisi) | [macOS · Apple Silicon](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Dig-Me-an-Ocean-9.0.2-macOS-Apple-Silicon.zip) | ZIP’i aç, uygulamayı Uygulamalar klasörüne taşı. |
+| Mac · Intel (deneme) | [macOS · Intel](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Dig-Me-an-Ocean-9.0.2-macOS-Intel.zip) | ZIP’i aç, uygulamayı Uygulamalar klasörüne taşı. |
+| Windows x64 | [Windows](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Dig-Me-an-Ocean-9.0.2-Windows.zip) | ZIP’i yeni bir klasöre çıkar, Dig Me an Ocean.exe dosyasını çalıştır. |
+| Tarayıcı | [WebGL 2](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Dig-Me-an-Ocean-9.0.2-Browser.zip) | ZIP’i aç, game.html dosyasını Chrome’da çalıştır. |
 
-**Tarayıcı** paketini açıp **game.html** dosyasını WebGL 2 destekleyen Chrome’da çalıştırabilirsin. Tek başına oynamak veya davetle katılmak için kullan. İnternet odasını kaptan Windows uygulamasından kurar. Yerel bir macOS uygulaması yok. Tarayıcı sürümü Mac’te henüz denenmedi.
+[Mac kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Mac-Oku.txt) · [Oyun kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Beni-Oku.txt) · [Mac SHA-256](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/macOS-SHA256SUMS.txt) · [Windows ve tarayıcı SHA-256](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/SHA256SUMS.txt)
+
+**Mac ve Windows aynı odada oynayabilir.** Her iki uygulamada da internet odası kurabilir, davetle katılabilir veya çevrimiçi odaları görebilirsin. Tarayıcı paketinde tek oyunculu oynayabilir ya da bir davete katılabilirsin.
+
+**Bağlantı testi** · Apple Silicon uygulamasıyla açılan şifreli odaya Windows 9.0.2 üzerinden katılıp sefere başladık. Intel paketinin yerleşik sunucusu iki oyuncuyla lobi ve başlatma testini geçti. Sanal Intel Mac’te WebGL 2 kullanılamadığı için görüntüyü Intel donanımında doğrulayamadık.
+
+Mac modelini **Apple menüsü → Bu Mac Hakkında** bölümünden kontrol et. Uygulama oda sunucusunu içerir. Mac’te bağımsız bir kayıt profili açılır. Apple Developer ID imzası ve Apple noter onayı bulunmuyor. macOS ilk açılışı engelleyebilir. [Apple’ın uygulama güvenliği kılavuzu](https://support.apple.com/tr-tr/102445) bu uyarıları açıklıyor. Windows uygulaması için WebView2 Runtime gerekir. Windows programları dijital imza taşımaz.
 
 ## Arkadaşlarınla oyna · 2–8 kişi
 
-1. Herkes **9.0.2** sürümünü açsın. Kaptan Windows uygulamasında **Arkadaşlarla oyna** menüsünden kapasiteyi seçsin. İki kişilik odada üçüncü oyuncu giremez. Sekiz kişilik oda açarsanız iki kişiyle başlasanız bile gemi ve harita sekiz kişilik olur.
+1. Herkes **9.0.2** sürümünü açsın. Kaptan Mac veya Windows uygulamasında **Arkadaşlarla oyna** menüsünden kapasiteyi seçsin. İki kişilik odada üçüncü oyuncu giremez. Sekiz kişilik oda açarsanız iki kişiyle başlasanız bile gemi ve harita sekiz kişilik olur.
 2. Yalnız arkadaşlarınla oynamak için **Sadece davet** seç ve istersen odaya şifre koy. Kayıtlı sefer için **Son kazıya devam et** seçeneğini işaretle. Ardından **Oda kur → Kopyala** ile daveti al.
-3. Arkadaşların Windows uygulamasında veya tarayıcıda `digmeanocean://` ile başlayan daveti oyundaki **Davetle katıl** alanına yapıştırsın. Şifreyi ayrı paylaş. Herkese açık odaları **Çevrimiçi odalar** bölümünden bulabilirsin.
+3. Arkadaşların Mac veya Windows uygulamasında ya da tarayıcıda `digmeanocean://` ile başlayan daveti oyundaki **Davetle katıl** alanına yapıştırsın. Şifreyi ayrı paylaş. Herkese açık odaları **Çevrimiçi odalar** bölümünden bulabilirsin.
 4. Herkes adını seçip **Hazırım** desin. Kaptan **Oyunu başlat** düğmesine bassın. Mikrofonu **N** ile aç, **L** tuşuna basılı tutarak konuş.
 
-Varsayılan doğrudan bağlantıda (WebRTC) kaptan ve katılımcı birbirinin IP adresini görebilir. Herkese açık odaların daveti ve doluluk bilgileri herkese açık Nostr sunucularına iletilir. Şifre ve oyuncu adları duyuruda yer almaz. Bağlantı kurulamazsa kaptan yeni bir odada Cloudflare tünelini deneyebilir. Kaptan oyundan çıkınca davet sona erer.
+Varsayılan doğrudan bağlantıda (WebRTC) kaptan ve katılımcı birbirinin IP adresini görebilir. Herkese açık odaların daveti ve doluluk bilgileri herkese açık Nostr sunucularına iletilir. Şifre ve oyuncu adları duyuruda yer almaz. Önce **Doğrudan · WebRTC** seçeneğini dene. Alternatif Cloudflare tüneli bazı ağlarda alan adı çözümlenemediğinde açılmayabilir. Kaptan oyundan çıkınca davet sona erer.
 
 ## 9.0.2 · El arabası yarışı
 
@@ -132,4 +143,4 @@ Bir arkadaşın ayrılırsa boşalan koltuğa bir başkası gelebilir. Başlang�
 - Yengecin veya ahtapotun başına nişan al. **Q** ile elindeki kürek, kazma veya kovayla vur. Boş elle veya araba sürerken yumruk atarsın. Yakalanırsan dört kez **Boşluk** tuşuna bas. **E** ile bir arkadaşını kurtar.
 - Geminin geçebilmesi için kanalı kesintisiz aç ve virajlarda pay bırak. **H** ile tüm kontrollere bak.
 
-GitHub’ın otomatik oluşturduğu **Source code** arşivlerinde oyun bulunmaz. Oynamak için yukarıdaki Windows veya tarayıcı paketini indir.
+GitHub’ın otomatik oluşturduğu **Source code** arşivlerinde oyun bulunmaz. Oynamak için yukarıdan bilgisayarına uygun paketi indir.
