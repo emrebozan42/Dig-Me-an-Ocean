@@ -2,18 +2,32 @@
 
 Bir oyuncak kürek, kumun ortasında kalmış bir gemi ve denize kadar açılacak 76–178 metrelik bir kanal. Tek başına veya en fazla yedi arkadaşınla kaz, yükü sat, ekipmanını büyüt ve tersanedeki gemiyi yüzdür.
 
-**[Dig Me an Ocean 9.0.0 · Windows x64 indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.0/Dig-Me-an-Ocean-9.0.0-Windows.zip)** · [Türkçe kılavuz](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.0/Beni-Oku.txt) · [SHA-256](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.0/SHA256SUMS.txt)
+**[Windows x64 · 9.0.2 indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Dig-Me-an-Ocean-9.0.2-Windows.zip)** · [Tarayıcı sürümü](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Dig-Me-an-Ocean-9.0.2-Browser.zip) · [Türkçe kılavuz](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/Beni-Oku.txt) · [SHA-256](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.0.2/SHA256SUMS.txt)
 
-ZIP’in tamamını yeni bir klasöre çıkar ve **Dig Me an Ocean.exe** dosyasını aç. Microsoft Edge WebView2 Runtime gerekir. Tek başına çevrimdışı oynamak için **game.html** dosyasını da açabilirsin. Oyun ve sunucu dijital imza taşımaz.
+**Windows** için ZIP’in tamamını yeni bir klasöre çıkar ve **Dig Me an Ocean.exe** dosyasını aç. Microsoft Edge WebView2 Runtime gerekir. Oyun ve sunucu dijital imza taşımaz.
+
+**Tarayıcı** paketini açıp **game.html** dosyasını WebGL 2 destekleyen Chrome’da çalıştırabilirsin. Tek başına oynamak veya davetle katılmak için kullan. İnternet odasını kaptan Windows uygulamasından kurar. Yerel bir macOS uygulaması yok. Tarayıcı sürümü Mac’te henüz denenmedi.
 
 ## Arkadaşlarınla oyna · 2–8 kişi
 
-1. Herkes **9.0.0 Windows sürümünü** açsın. Kaptan **Arkadaşlarla oyna** menüsünden kapasiteyi seçsin. İki kişilik odada üçüncü oyuncu giremez. Sekiz kişilik oda açarsanız iki kişiyle başlasanız bile gemi ve harita sekiz kişilik olur.
+1. Herkes **9.0.2** sürümünü açsın. Kaptan Windows uygulamasında **Arkadaşlarla oyna** menüsünden kapasiteyi seçsin. İki kişilik odada üçüncü oyuncu giremez. Sekiz kişilik oda açarsanız iki kişiyle başlasanız bile gemi ve harita sekiz kişilik olur.
 2. Yalnız arkadaşlarınla oynamak için **Sadece davet** seç ve istersen odaya şifre koy. Kayıtlı sefer için **Son kazıya devam et** seçeneğini işaretle. Ardından **Oda kur → Kopyala** ile daveti al.
-3. Arkadaşların oyunu en az bir kez açtıktan sonra `digmeanocean://` ile başlayan daveti oyundaki **Davetle katıl** alanına yapıştırsın. Şifreyi ayrı paylaş. Herkese açık odaları **Çevrimiçi odalar** bölümünden bulabilirsin.
+3. Arkadaşların Windows uygulamasında veya tarayıcıda `digmeanocean://` ile başlayan daveti oyundaki **Davetle katıl** alanına yapıştırsın. Şifreyi ayrı paylaş. Herkese açık odaları **Çevrimiçi odalar** bölümünden bulabilirsin.
 4. Herkes adını seçip **Hazırım** desin. Kaptan **Oyunu başlat** düğmesine bassın. Mikrofonu **N** ile aç, **L** tuşuna basılı tutarak konuş.
 
 Varsayılan doğrudan bağlantıda (WebRTC) kaptan ve katılımcı birbirinin IP adresini görebilir. Herkese açık odaların daveti ve doluluk bilgileri herkese açık Nostr sunucularına iletilir. Şifre ve oyuncu adları duyuruda yer almaz. Bağlantı kurulamazsa kaptan yeni bir odada Cloudflare tünelini deneyebilir. Kaptan oyundan çıkınca davet sona erer.
+
+## 9.0.2 · El arabası yarışı
+
+- Sürücü boş el arabasını **E** ile tutsun. Yolcu elleri boşken arabaya bakıp **X** ile binsin. Damalı başlangıç kapısı ve harita işareti o zaman görünür.
+- Sürücü kapıya yaklaşınca yarış tuşu ekranda belirir. Varsayılan tuş **X**. Diğer ikililerin katılmak için **8 saniyesi** var. Başlama sesine kadar kapıda bekle, sonra kapılardan sırayla geç. Tek ikili kendi rekorunu kırmayı deneyebilir.
+- Yarış yokken son yolcu indiğinde kapı ve harita işareti kaybolur. **G** ile arabadan inebilirsin.
+
+## 9.0.0’dan beri gelen diğer yenilikler
+
+- **Karakterim** ekranında 10 hazır model arasından seç, yüzünü, saçını ve kıyafetini değiştir. **Modellerim** bölümünde üç görünüm saklayabilirsin.
+- **Kule vinç** sahanın ortasına yakın uygun kıyı noktasına kurulur. Kolun uzunluğu adaya göre ayarlanır ve kıskaç dört köşeye ulaşır. Eski kayıtlarındaki vinçler de taşınır ve yüklerini korur.
+- Eski kariyerin için aynı Windows profilinde **Devam et** düğmesini kullan. Tarayıcıda kayıtlarına erişmek için aynı profili ve dosya yolunu koru.
 
 ## 9.0.0 · İlk Su
 
@@ -118,4 +132,4 @@ Bir arkadaşın ayrılırsa boşalan koltuğa bir başkası gelebilir. Başlang�
 - Yengecin veya ahtapotun başına nişan al. **Q** ile elindeki kürek, kazma veya kovayla vur. Boş elle veya araba sürerken yumruk atarsın. Yakalanırsan dört kez **Boşluk** tuşuna bas. **E** ile bir arkadaşını kurtar.
 - Geminin geçebilmesi için kanalı kesintisiz aç ve virajlarda pay bırak. **H** ile tüm kontrollere bak.
 
-Bu depo oyun paketlerini ve kullanım bilgilerini dağıtır. GitHub'ın otomatik oluşturduğu kaynak arşivleri yerine yukarıdaki Windows paketini indir. Oyun ve liman sunucusu dijital imza taşımaz. Çevrimdışı oyun için ZIP içindeki **game.html** dosyası da kullanılabilir.
+GitHub’ın otomatik oluşturduğu **Source code** arşivlerinde oyun bulunmaz. Oynamak için yukarıdaki Windows veya tarayıcı paketini indir.
