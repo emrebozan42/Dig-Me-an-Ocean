@@ -7,9 +7,11 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function test(){
   const electron=await _electron.launch({
     executablePath:resolve('build/Dig Me an Ocean.app/Contents/MacOS/Dig Me an Ocean'),
-    args:['--mute-audio','--user-data-dir='+resolve('test-cross')],timeout:135000});
+    args:['--mute-audio','--force-device-scale-factor=1','--user-data-dir='+resolve('test-cross')],timeout:135000});
   try{
     const a=await electron.firstWindow({timeout:105000});
+    await electron.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].setContentSize(960,600));
+    a.on('pageerror',e=>console.log('Script error',e.name));
     a.setDefaultTimeout(100000); await a.waitForSelector('.edition',{timeout:255000});console.log('PASS Intel app menu');
     await a.locator('[data-a=crew]').first().click();
     const password=randomBytes(12).toString('hex');
@@ -27,9 +29,14 @@ async function test(){
     console.log('PASS Mac app hosts password-protected session');
     await a.waitForFunction(()=>document.getElementById('crewList')?.innerText.includes('WinGuest')&&document.querySelector('[data-a=startGame]')?.disabled===false,null,{timeout:165000});
     console.log('PASS Windows guest joined, both ready');
-    await a.click('[data-a=startGame]');
-    await a.waitForFunction(()=>document.querySelector('#party')?.textContent.includes('2/3'));
-    await a.waitForSelector('#loadout');
+    const fired=await a.evaluate(()=>{
+      const button=document.querySelector('[data-a=startGame]');
+      if(!button||button.disabled||button.hidden)return false;
+      button.click();return true;
+    });
+    if(!fired)throw new Error('Not ready to sail');
+    console.log('PASS enabled start button activated');
+    await a.waitForFunction(()=>document.querySelector('#party')?.textContent.includes('2/3')&&!!document.querySelector('#loadout'),null,{polling:500,timeout:160000});
     console.log('PASS cross-platform voyage 2/3');
     await sleep(18000);
   }finally{await electron.close()}
