@@ -2,7 +2,7 @@ name: Mac application 9.0.2
 on:
   push:
     branches: [macos-9.0.2]
-    paths: ['mac/**', '.github/workflows/macos.yml']
+    paths: ['mac/**', 'cross/native.cjs', 'cross/package*.json']
 permissions:
   contents: read
 jobs:
@@ -12,8 +12,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - target: x64
+          - target: arm64
             runner: macos-15
+            edition: Apple-Silicon
+          - target: x64
+            runner: macos-26-intel
             edition: Intel
     runs-on: ${{ matrix.runner }}
     steps:
@@ -22,9 +25,14 @@ jobs:
           persist-credentials: false
       - name: Assemble and inspect macOS application
         run: |
-          arch -x86_64 /usr/bin/uname -m
           python3 -u mac/build.py ${{ matrix.target }}
+      - name: Check native two-client room
+        run: |
+          npm ci --prefix cross --ignore-scripts --no-audit --no-fund
+          node cross/native.cjs
+      # The hosted Intel machines report WebGL 2 as unavailable.
       - name: Test private multiplayer with two separate app profiles
+        if: matrix.target == 'arm64'
         timeout-minutes: 9
         run: |
           npm ci --prefix mac --ignore-scripts --no-audit --no-fund
