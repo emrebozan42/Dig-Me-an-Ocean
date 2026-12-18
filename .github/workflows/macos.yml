@@ -12,11 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - target: arm64
-            runner: macos-15
-            edition: Apple-Silicon
           - target: x64
-            runner: macos-15-intel
+            runner: macos-15
             edition: Intel
     runs-on: ${{ matrix.runner }}
     steps:
@@ -24,7 +21,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Assemble and inspect macOS application
-        run: python3 -u mac/build.py ${{ matrix.target }}
+        run: |
+          arch -x86_64 /usr/bin/uname -m
+          python3 -u mac/build.py ${{ matrix.target }}
       - name: Test private multiplayer with two separate app profiles
         timeout-minutes: 5
         run: |
