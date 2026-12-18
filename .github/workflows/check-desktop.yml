@@ -1,28 +1,41 @@
-name: Check Mac tunnel transport
+name: Native Intel application and room
 on:
   push:
     branches: [macos-9.0.2]
-    paths: ['cross/**', '.github/workflows/check-desktop.yml']
+    paths: ['cross/native.cjs', '.github/workflows/check-desktop.yml']
 permissions:
-  actions: read
   contents: read
 jobs:
-  MacHost:
-    runs-on: macos-15
-    timeout-minutes: 9
+  native:
+    runs-on: macos-26-intel
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
-        with:
-          name: mac-arm64
-          run-id: 50301321313
-          github-token: ${{ github.token }}
-      - name: Host in the archived release
-        env:
-          TEST_ROUTE: tunnel
+      - name: Build native Intel binaries
         run: |
-          echo "dad2afdfef31ac4d024d63198aa299c0a2cfc331e8aa925d919f22542df6e9ea  Dig-Me-an-Ocean-9.0.2-macOS-Apple-Silicon.zip" | shasum -a 256 -c -
-          ditto -x -k Dig-Me-an-Ocean-9.0.2-macOS-Apple-Silicon.zip build
-          node cross/transport.cjs
+          test "$(uname -m)" = x86_64
+          python3 -u mac/build.py x64
+      - name: Verify the bundled room on Intel
+        run: |
+          npm ci --prefix cross --ignore-scripts --no-audit --no-fund
+          node cross/native.cjs
+      - name: Verify Intel archive
+        run: |
+          base="Dig-Me-an-Ocean-9.0.2-macOS-Intel.zip"
+          ditto -c -k --sequesterRsrc --keepParent "build/Dig Me an Ocean.app" "$base"
+          ditto -x -k "$base" verify
+          codesign --verify --deep --strict "verify/Dig Me an Ocean.app"
+          shasum -a 256 "$base"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: mac-x64
+          path: Dig-Me-an-Ocean-9.0.2-macOS-Intel.zip
+          if-no-files-found: error
+          retention-days: 2
+          compression-level: 0
+      - name: Full game on native Intel macOS
+        run: |
+          npm ci --prefix mac --ignore-scripts --no-audit --no-fund
+          node mac/smoke.cjs
