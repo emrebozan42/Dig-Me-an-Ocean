@@ -1,0 +1,47 @@
+name: Mac application 9.0.2
+on:
+  push:
+    branches: [macos-9.0.2]
+    paths: ['mac/**', '.github/workflows/macos.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    timeout-minutes: 16
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - target: arm64
+            runner: macos-15
+            edition: Apple-Silicon
+          - target: x64
+            runner: macos-15-intel
+            edition: Intel
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Assemble and inspect macOS application
+        run: python3 -u mac/build.py ${{ matrix.target }}
+      - name: Test private multiplayer with two separate app profiles
+        timeout-minutes: 5
+        run: |
+          npm ci --prefix mac --ignore-scripts --no-audit --no-fund
+          node mac/smoke.cjs
+      - name: Archive app with Unix permissions
+        run: |
+          base="Dig-Me-an-Ocean-9.0.2-macOS-${{ matrix.edition }}.zip"
+          ditto -c -k --sequesterRsrc --keepParent "build/Dig Me an Ocean.app" "$base"
+          ditto -x -k "$base" verify
+          codesign --verify --deep --strict "verify/Dig Me an Ocean.app"
+          shasum -a 256 "$base"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: mac-${{ matrix.target }}
+          path: Dig-Me-an-Ocean-9.0.2-macOS-*.zip
+          if-no-files-found: error
+          retention-days: 2
+          compression-level: 0
+
