@@ -72,7 +72,10 @@ run('iconutil','-c','icns',icons,'-o',resources/'Ship.icns')
 def plist(path,main):
     file=path/'Contents/Info.plist'
     pl=plistlib.loads(file.read_bytes())
-    old=pl['CFBundleExecutable']
+    old=pl.get('CFBundleExecutable',path.stem)
+    binaries=[f for f in (path/'Contents/MacOS').iterdir() if f.is_file()]
+    if len(binaries)==1:old=binaries[0].name
+    print('Bundle',path.name,old,flush=True)
     new=old.replace('Electron',name,1)
     pl.update(CFBundleDisplayName=new,CFBundleName=new,CFBundleExecutable=new,CFBundleShortVersionString=tag,CFBundleVersion=tag)
     pl['CFBundleIdentifier']=bundle if main else bundle+'.helper'+old.replace('Electron Helper','').replace(' (','.').replace(')','').replace(' ','').lower()
@@ -92,7 +95,7 @@ def plist(path,main):
         run('codesign','--force','--sign','-','--timestamp=none',dest)
 for helper in list((data/'Frameworks').glob('Electron Helper*.app')):plist(helper,False)
 plist(app,True)
-run('codesign','--force','--sign','-','--timestamp=none',app)
+run('codesign','--force','--deep','--sign','-','--timestamp=none',app)
 run('codesign','--verify','--strict','--deep','--verbose=2',app)
 run('plutil','-lint',data/'Info.plist')
 run('file',data/'MacOS'/name)
