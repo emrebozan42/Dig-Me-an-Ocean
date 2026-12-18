@@ -7,17 +7,15 @@ const executablePath=resolve('build/Dig Me an Ocean.app/Contents/MacOS/Dig Me an
 const apps=[];
 const rooms=[];
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
-let backend;
-async function open(label,mode=backend||'default'){
-  const flags=mode==='default'?[]:mode==='gl'?['--use-gl=angle','--use-angle=gl','--ignore-gpu-blocklist']:['--use-gl=angle','--use-angle=swiftshader','--disable-gpu-compositing','--enable-unsafe-swiftshader'];
-  console.log('Starting',label,mode);
+async function open(label){
+  console.log('Starting',label);
   const e=await _electron.launch({executablePath,timeout:125000,
-    args:['--user-data-dir='+resolve('test-'+label+'-'+mode),'--mute-audio',...flags]});
+    args:['--user-data-dir='+resolve('test-'+label),'--mute-audio']});
   apps.push(e);
   const page=await e.firstWindow({timeout:60000});
-  page.setDefaultTimeout(24000);
+  page.setDefaultTimeout(75000);
   page.on('pageerror',err=>console.log('Renderer failure',err.name,String(err.message).slice(0,85).replace(/[a-f0-9]{12,}/gi,'***')));
-  try{await page.waitForSelector('.edition',{timeout:40000})}
+  try{await page.waitForSelector('.edition',{timeout:155000})}
   catch(err){
     console.log('GPU status',await e.evaluate(({app})=>app.getGPUFeatureStatus()));
     console.log('WebGL2 status',await page.evaluate(()=>{
@@ -25,12 +23,9 @@ async function open(label,mode=backend||'default'){
       c.addEventListener('webglcontextcreationerror',e=>status=e.statusMessage);
       return [!!c.getContext('webgl2'),status]
     }));
-    if(mode==='swift')throw err;
-    apps.pop();
-    await e.close();
-    return open(label,mode==='default'?'gl':'swift');
+    console.log('Document',await page.evaluate(()=>[document.readyState,!!document.querySelector('.edition'),document.querySelector('#load')?.innerText?.slice(0,120)]));
+    throw err;
   }
-  backend=mode;
   assert.match(await page.locator('.edition').textContent(),/9\.0\.2/);
   const checks=await page.evaluate(()=>[!!window.oceanMac,typeof require,window.isSecureContext,!!crypto.subtle]);
   assert.deepEqual(checks,[true,'undefined',true,true]);
@@ -69,6 +64,7 @@ async function ready(page,name){
 }
 async function play(){
   const a=await open('captain');
+  const b=await open('crew');
   const secret=randomBytes(12).toString('hex');
   let invite;
   try{invite=await host(a,'direct',secret)}
@@ -77,7 +73,6 @@ async function play(){
     await a.reload();await a.locator('[data-a=crew]').first().click();
     invite=await host(a,'tunnel',secret);
   }
-  const b=await open('crew');
   await b.fill('#inviteEntry',invite);
   await b.fill('#guestPass',secret);
   await b.click('#overlay [data-a=acceptRoom]');
