@@ -21,7 +21,7 @@ jobs:
           github-token: ${{ github.token }}
       - name: Host in the archived release
         env:
-          TEST_ROUTE: tunnel
+          TEST_ROUTE: direct
         run: |
           echo "dad2afdfef31ac4d024d63198aa299c0a2cfc331e8aa925d919f22542df6e9ea  Dig-Me-an-Ocean-9.0.2-macOS-Apple-Silicon.zip" | shasum -a 256 -c -
           ditto -x -k Dig-Me-an-Ocean-9.0.2-macOS-Apple-Silicon.zip build

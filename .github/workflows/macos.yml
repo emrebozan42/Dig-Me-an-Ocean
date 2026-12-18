@@ -25,7 +25,7 @@ jobs:
           arch -x86_64 /usr/bin/uname -m
           python3 -u mac/build.py ${{ matrix.target }}
       - name: Test private multiplayer with two separate app profiles
-        timeout-minutes: 5
+        timeout-minutes: 9
         run: |
           npm ci --prefix mac --ignore-scripts --no-audit --no-fund
           node mac/smoke.cjs

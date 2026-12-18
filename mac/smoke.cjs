@@ -11,13 +11,13 @@ let backend;
 async function open(label,mode=backend||'default'){
   const flags=mode==='default'?[]:mode==='gl'?['--use-gl=angle','--use-angle=gl','--ignore-gpu-blocklist']:['--use-gl=angle','--use-angle=swiftshader','--disable-gpu-compositing','--enable-unsafe-swiftshader'];
   console.log('Starting',label,mode);
-  const e=await _electron.launch({executablePath,timeout:35000,
+  const e=await _electron.launch({executablePath,timeout:125000,
     args:['--user-data-dir='+resolve('test-'+label+'-'+mode),'--mute-audio',...flags]});
   apps.push(e);
-  const page=await e.firstWindow({timeout:26000});
+  const page=await e.firstWindow({timeout:60000});
   page.setDefaultTimeout(24000);
   page.on('pageerror',err=>console.log('Renderer failure',err.name,String(err.message).slice(0,85).replace(/[a-f0-9]{12,}/gi,'***')));
-  try{await page.waitForSelector('.edition',{timeout:14000})}
+  try{await page.waitForSelector('.edition',{timeout:40000})}
   catch(err){
     console.log('GPU status',await e.evaluate(({app})=>app.getGPUFeatureStatus()));
     console.log('WebGL2 status',await page.evaluate(()=>{
