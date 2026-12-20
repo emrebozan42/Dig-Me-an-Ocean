@@ -1,1 +1,1 @@
-{"name":"dig-me-an-ocean","productName":"Dig Me an Ocean","version":"9.0.2","main":"main.cjs","private":true,"devDependencies":{"playwright-core":"1.66.1"}}
+{"name":"dig-me-an-ocean","productName":"Dig Me an Ocean","version":"9.3.2","main":"main.cjs","private":true,"devDependencies":{"playwright-core":"1.66.1"}}

@@ -1,10 +1,10 @@
-"""Repackage the released 9.0.2 game for local play and desktop multiplayer."""
+"""Repackage the released 9.3.2 game for local play and desktop multiplayer."""
 from pathlib import Path
 import hashlib,subprocess,sys,shutil,os,plistlib,zipfile,concurrent.futures
 run=lambda *args:subprocess.run([str(x) for x in args],check=True)
 arch=sys.argv[1]
 assert arch in ('arm64','x64')
-tag='9.0.2'
+tag='9.3.2'
 cpu='arm64' if arch=='arm64' else 'amd64'
 root=Path(__file__).resolve().parent
 out=Path.cwd()/'build'
@@ -23,7 +23,7 @@ runtime='10.0.16'
 win=f'Dig-Me-an-Ocean-{tag}-Windows.zip'
 base='https://github.com/'
 targets={
-  win:(base+f'emrebozan42/Dig-Me-an-Ocean/releases/download/v{tag}/{win}','ec19457bdfd7c66befc055bbfd7817596c301954cdba3308b0bb5f2433b3e14d'),
+  win:(base+f'emrebozan42/Dig-Me-an-Ocean/releases/download/v{tag}/{win}','0c79040d2d51c0d7b6a551b3170d11abf225899b8e56282afa18c6bec8178792'),
   'electron.zip':(base+f'electron/electron/releases/download/v{electron}/electron-v{electron}-darwin-{arch}.zip',
       '4b70082b29acbb746d1a0d4f20290ca7f988f2c07a29a2082b2b3b88bac79b1e' if arch=='arm64' else '5f24b6b10fdc4c40ca1ff4927cc4f7f29a3743f63230a4970d10c282f5b8ab2f'),
   'runtime.tgz':(f'https://builds.dotnet.microsoft.com/dotnet/Runtime/{runtime}/dotnet-runtime-{runtime}-osx-{arch}.tar.gz',
@@ -49,7 +49,7 @@ for src in ['Harbor.dll','Harbor.runtimeconfig.json']:shutil.copy2(root/src,flee
 with zipfile.ZipFile(win) as z:
     for file in ('game.html','Cloudflare-LICENSE.txt','Beni-Oku.txt'):
         z.extract(file,fleet)
-assert hashlib.sha256((fleet/'game.html').read_bytes()).hexdigest()=='a1f0384f608e655a68a4bb4ed256ad36930a362360f89294ad7c19ce0e5fa4f1'
+assert hashlib.sha256((fleet/'game.html').read_bytes()).hexdigest()=='8f23a80219925e17715a5381617ddfa63348f1f88c946b133058716257a6e22c'
 for file in ['LICENSE','LICENSES.chromium.html']:
     if Path(file).exists():shutil.copy2(file,resources/('Electron-'+file))
 run('tar','-xzf','runtime.tgz','-C',fleet/'runtime')
