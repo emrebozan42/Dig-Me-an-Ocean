@@ -26,7 +26,7 @@ async function open(label){
     console.log('Document',await page.evaluate(()=>[document.readyState,!!document.querySelector('.edition'),document.querySelector('#load')?.innerText?.slice(0,120)]));
     throw err;
   }
-  assert.match(await page.locator('.edition').getAttribute('title'),/9\.3\.2/);
+  assert.match(await page.locator('.edition').getAttribute('title'),/9\.4\.0/);
   const checks=await page.evaluate(()=>[!!window.oceanMac,typeof require,window.isSecureContext,!!crypto.subtle]);
   assert.deepEqual(checks,[true,'undefined',true,true]);
   console.log('PASS secure game window, desktop bridge and sandbox',label);

@@ -1,7 +1,7 @@
-name: Mac application 9.3.2
+name: Mac application 9.4.0
 on:
   push:
-    branches: [macos-9.3.2]
+    branches: [macos-9.4.0]
     paths: ['mac/**', 'cross/native.cjs', 'cross/package*.json']
 permissions:
   contents: read
@@ -39,7 +39,7 @@ jobs:
           node mac/smoke.cjs
       - name: Archive app with Unix permissions
         run: |
-          base="Dig-Me-an-Ocean-9.3.2-macOS-${{ matrix.edition }}.zip"
+          base="Dig-Me-an-Ocean-9.4.0-macOS-${{ matrix.edition }}.zip"
           ditto -c -k --sequesterRsrc --keepParent "build/Dig Me an Ocean.app" "$base"
           ditto -x -k "$base" verify
           codesign --verify --deep --strict "verify/Dig Me an Ocean.app"
@@ -47,8 +47,35 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: mac-${{ matrix.target }}
-          path: Dig-Me-an-Ocean-9.3.2-macOS-*.zip
+          path: Dig-Me-an-Ocean-9.4.0-macOS-*.zip
           if-no-files-found: error
           retention-days: 2
           compression-level: 0
 
+
+  publish-mac:
+    needs: build
+    if: github.repository == 'emrebozan42/Dig-Me-an-Ocean' && github.ref == 'refs/heads/macos-9.4.0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Attach verified Mac apps to the 9.4.0 release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh run download "$GITHUB_RUN_ID" -n mac-arm64 -D apps
+          gh run download "$GITHUB_RUN_ID" -n mac-x64 -D apps
+          cd apps
+          for arch in Apple-Silicon Intel; do
+            file="Dig-Me-an-Ocean-9.4.0-macOS-$arch.zip"
+            unzip -tq "$file"
+            actual=$(unzip -p "$file" 'Dig Me an Ocean.app/Contents/Resources/fleet/game.html' | sha256sum | cut -d ' ' -f1)
+            test "$actual" = '0753752e4b9a3d535eda898c7d40e6a5a9ffa3c1188da5eb6ec7c1dc5096b708'
+            sha256sum "$file" >> macOS-SHA256SUMS.txt
+          done
+          gh release upload v9.4.0 Dig-Me-an-Ocean-9.4.0-macOS-Apple-Silicon.zip Dig-Me-an-Ocean-9.4.0-macOS-Intel.zip macOS-SHA256SUMS.txt

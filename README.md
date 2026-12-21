@@ -2,24 +2,33 @@
 
 Bir oyuncak kürek, kumun ortasında kalmış bir gemi ve denize kadar açılacak 76–178 metrelik bir kanal. Tek başına veya en fazla yedi arkadaşınla kaz, yükü sat, ekipmanını büyüt ve tersanedeki gemiyi yüzdür.
 
-## [9.3.2 indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/tag/v9.3.2)
+## [9.4.0 indir](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/tag/v9.4.0)
 
-**Birlikte oynarken herkes 9.3.2 sürümünü kullansın.** Oyun paketlerini aşağıdan indirin. GitHub’ın otomatik oluşturduğu “Source code” arşivleri oyunu içermez.
+**Birlikte oynarken herkes 9.4.0 sürümünü kullansın.** Oyun paketlerini aşağıdan indirin. GitHub’ın otomatik oluşturduğu “Source code” arşivleri oyunu içermez.
 
 | Platform | İndir | Kurulum |
 | --- | --- | --- |
-| Windows x64 | [Windows ZIP](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.3.2/Dig-Me-an-Ocean-9.3.2-Windows.zip) | ZIP’in tamamını yeni bir klasöre çıkar. **Dig Me an Ocean.exe** dosyasını çalıştır. |
-| Tarayıcı | [Tarayıcı ZIP](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.3.2/Dig-Me-an-Ocean-9.3.2-Browser.zip) | ZIP’i açıp **game.html** dosyasını WebGL 2 destekleyen Chrome’da çalıştır. |
+| Windows x64 | [Windows ZIP](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/Dig-Me-an-Ocean-9.4.0-Windows.zip) | ZIP’in tamamını yeni bir klasöre çıkar. **Dig Me an Ocean.exe** dosyasını çalıştır. |
+| Tarayıcı | [Tarayıcı ZIP](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/Dig-Me-an-Ocean-9.4.0-Browser.zip) | ZIP’i açıp **game.html** dosyasını WebGL 2 destekleyen Chrome’da çalıştır. |
 
-[Türkçe oyun kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.3.2/Beni-Oku.txt) · [Windows ve tarayıcı kontrol toplamları](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.3.2/SHA256SUMS.txt)
+[Türkçe oyun kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/Beni-Oku.txt) · [Windows ve tarayıcı kontrol toplamları](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/SHA256SUMS.txt)
+
 
 Windows uygulaması WebView2 Runtime gerektirir. Windows programları dijital imza taşımaz. Tarayıcı sürümünde tek başına oynayabilir veya bir davete katılabilirsin.
+
+## 9.4.0’da neler değişti?
+
+Kaptan Rauf’un anısında köpek balığının lava düştüğü anı ve Közdiş’e dönüşümünü görebilirsin.
+
+- **Saldırılar artık sabit bir sıra izlemiyor.** Közdiş geri çekilip aniden hızlanıyor, havada yön değiştiriyor ve peş peşe sıçrıyor. Kuyruk darbesinden gelen dalganın üzerinden zıpla.
+- **Ateş taşlarına dikkat.** Kimi zaman üçlü yayılıyor, kimi zaman koştuğun yöne düşüyorlar. Aynı hızla daire çizmek yerine yönünü ve hızını değiştir.
+- **Beş silahın atış hissi yenilendi.** Geri tepme, kovanlar, namlu alevi, mermi izleri ve vuruş sesleri değişti. Sağ tuşla nişan al. Turuncu işaret kritik isabeti gösterir.
 
 ## Közdiş avı
 
 Zümrüt Adası’ndaki yanardağa çıkın. Kraterin kenarında herkes **E** ile Kaptan Rauf’un çağrısını kabul etsin. Kaptanın hikâyesinden sonra beş silah arasından seçiminizi yapın.
 
-- Közdiş’in canı oyuncu başına **18.000** artar. Dört kişide 72.000, sekiz kişide 144.000 canı vardır.
+- Közdiş’in başlangıç canı **oyuncu sayısı × 18.000**. Dört kişide 72.000, sekiz kişide 144.000 canı vardır.
 - Son silah seçildiğinde 6 dakikalık sayaç başlar. İlk 120 saniyede lav zırhı son %10 canı korur. Zırhta biriken hasar ikinci dakikanın sonunda uygulanır.
 - Pompalı tüfek sekiz saçma atar. Saçma başına **24 hasar**, sekiz gövde isabetinde **192 hasar** verir. Sol tıkla ateş et, sağ tıkla nişan al ve **R** ile doldur.
 - Bayılan arkadaşını 10 saniye içinde **E** ile kaldırırsan 50 canla döner. Leylek getirirse 30 canla başlar. Tüm ekip bayılırsa veya süre dolarsa yeniden deneyin.
@@ -29,7 +38,7 @@ Ormanda ağaçlar devrilip kütüklere ayrılıyor. Odun çantanı Kazı Kampı�
 
 ## Arkadaşlarınla oyna · 2–8 kişi
 
-1. Herkes **9.3.2** sürümünü açsın. Kaptan Mac veya Windows uygulamasında **Arkadaşlarla oyna** menüsünden kapasiteyi seçsin. İki kişilik odada üçüncü oyuncu giremez. Sekiz kişilik oda açarsanız iki kişiyle başlasanız bile gemi ve harita sekiz kişilik olur.
+1. Herkes **9.4.0** sürümünü açsın. Kaptan Mac veya Windows uygulamasında **Arkadaşlarla oyna** menüsünden kapasiteyi seçsin. İki kişilik odada üçüncü oyuncu giremez. Sekiz kişilik oda açarsanız iki kişiyle başlasanız bile gemi ve harita sekiz kişilik olur.
 2. Yalnız arkadaşlarınla oynamak için **Sadece davet** seç ve istersen odaya şifre koy. Kayıtlı sefer için **Son kazıya devam et** seçeneğini işaretle. Ardından **Oda kur → Kopyala** ile daveti al.
 3. Arkadaşların Mac veya Windows uygulamasında ya da tarayıcıda `digmeanocean://` ile başlayan daveti oyundaki **Davetle katıl** alanına yapıştırsın. Şifreyi ayrı paylaş. Herkese açık odaları **Çevrimiçi odalar** bölümünden bulabilirsin.
 4. Herkes adını seçip **Hazırım** desin. Kaptan **Oyunu başlat** düğmesine bassın. Mikrofonu **N** ile aç, **L** tuşuna basılı tutarak konuş.
