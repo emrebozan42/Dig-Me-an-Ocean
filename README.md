@@ -9,10 +9,13 @@ Bir oyuncak kürek, kumun ortasında kalmış bir gemi ve denize kadar açılaca
 | Platform | İndir | Kurulum |
 | --- | --- | --- |
 | Windows x64 | [Windows ZIP](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/Dig-Me-an-Ocean-9.4.0-Windows.zip) | ZIP’in tamamını yeni bir klasöre çıkar. **Dig Me an Ocean.exe** dosyasını çalıştır. |
+| Mac · Apple Silicon | [M serisi ZIP](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/Dig-Me-an-Ocean-9.4.0-macOS-Apple-Silicon.zip) | ZIP’i aç, uygulamayı Uygulamalar klasörüne taşı. |
+| Mac · Intel (deneme) | [Intel ZIP](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/Dig-Me-an-Ocean-9.4.0-macOS-Intel.zip) | ZIP’i aç, uygulamayı Uygulamalar klasörüne taşı. |
 | Tarayıcı | [Tarayıcı ZIP](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/Dig-Me-an-Ocean-9.4.0-Browser.zip) | ZIP’i açıp **game.html** dosyasını WebGL 2 destekleyen Chrome’da çalıştır. |
 
-[Türkçe oyun kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/Beni-Oku.txt) · [Windows ve tarayıcı kontrol toplamları](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/SHA256SUMS.txt)
+[Türkçe oyun kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/Beni-Oku.txt) · [Windows ve tarayıcı kontrol toplamları](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/SHA256SUMS.txt) · [Mac kurulum kılavuzu](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/Mac-Oku.txt) · [Mac kontrol toplamları](https://github.com/emrebozan42/Dig-Me-an-Ocean/releases/download/v9.4.0/macOS-SHA256SUMS.txt)
 
+**Mac modelini seçmek için** Apple menüsünden **Bu Mac Hakkında** bölümüne bak. M serisi için Apple Silicon paketini indir. Intel sürümünde oda sunucusu sınandı. Intel donanımında oyunun görüntüsü doğrulanmadı. Mac paketlerinde Apple Developer ID imzası ve noter onayı bulunmadığından macOS ilk açılışı engelleyebilir.
 
 Windows uygulaması WebView2 Runtime gerektirir. Windows programları dijital imza taşımaz. Tarayıcı sürümünde tek başına oynayabilir veya bir davete katılabilirsin.
 
